@@ -1,4 +1,5 @@
-// Save the final make.fun pizza pitch and report its character count.
+// Save the final make.fun pizza pitch: one paragraph under 1000 characters.
+// Write the pitch to disk and report its character count.
 import {
   mkdirSync,
   writeFileSync,
