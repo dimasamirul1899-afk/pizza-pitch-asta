@@ -9,3 +9,5 @@ node main.ts
 ```
 
 The program creates `/output`, writes the pitch to `/output/entry.txt`, and prints the entry's character count. The output location must be writable.
+
+The entry is 714 characters, in one paragraph.
